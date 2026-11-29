@@ -56,6 +56,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'myapp',
     'payments',
+    'products',
 
 # Third-party apps
     'rest_framework',
