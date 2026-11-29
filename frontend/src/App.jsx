@@ -13,6 +13,7 @@ import Contact from "./pages/Contact";
 import About from "./pages/About";
 import Services from "./pages/Services";
 import Upload from "./pages/Upload";
+import Payment from "./pages/Payment";
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
         <Link to="/contact">Contact</Link>
         <Link to="/services">Services</Link>
         <Link to="/upload">Upload Product</Link>
+        <Link to="/payment" className="btn btn-success">Pay Now</Link>
       </nav>
 
       <Routes>
@@ -31,6 +33,7 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/services" element={<Services />} />
         <Route path="/upload" element={<Upload />} />
+        <Route path="/payment" element={<Payment />} />
       </Routes>
     </div>
   );
